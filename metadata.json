@@ -1,0 +1,6 @@
+{
+  "name": "تبدیل واحدهای کتاب به JSON",
+  "description": "ابزار تبدیل جفت فایل‌های پرامپت و PDF واحدهای کتاب به فایل‌های JSON استاندارد با استفاده از هوش مصنوعی Gemini، همراه با بررسی خودکار، ذخیره‌سازی محلی در مرورگر و خروجی یکجای ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
